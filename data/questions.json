@@ -1,0 +1,251 @@
+{
+  "interest": [
+    {
+      "id": "i1",
+      "text": "How much do you enjoy solving complex mathematical problems?",
+      "options": ["Not at all", "Slightly", "Moderately", "Very much", "Extremely"],
+      "category": "analytical"
+    },
+    {
+      "id": "i2",
+      "text": "What type of tasks do you enjoy the most?",
+      "options": ["Analyzing data and solving complex problems","Creating designs, art, or music","Leading a team and making decisions","Helping and caring for others","Working with machines, tools, or technology"],
+      "category": "analytical"
+    },
+    {
+      "id": "i3",
+      "text": " Which environment do you prefer to work in?",
+      "options": ["A quiet office where I can focus", "A creative studio with lots of brainstorming", "A fast-paced, competitive corporate setting", " A hospital, school, or community space", "A lab, workshop, or outdoor setting"],
+      "category": "analytical"
+    },
+    {
+      "id": "i4",
+      "text": "What motivates you the most in a job?",
+      "options": ["Solving problems and improving systems","Expressing creativity and making art","Achieving success and making money","Making a positive impact on people’s lives","Working with hands-on tasks and technology"],
+      "category": "analytical"
+    },
+    {
+      "id": "i5",
+      "text": "How do you prefer to work?",
+      "options": ["Alone, focusing on technical details","In a team, sharing creative ideas","Leading and making important decisions","Helping and guiding others directly","Outdoors or working with tools and equipment"],
+      "category": "analytical"
+    },
+    {
+      "id": "i6",
+      "text": "What kind of problems do you like solving?",
+      "options": ["Logical problems, numbers, and patterns","Designing new ideas and creative solutions","Business challenges and financial decisions","Emotional or social problems for people","Technical issues with machines or software"],
+      "category": "analytical"
+    },
+    {
+      "id": "i7",
+      "text": "What is your ideal work schedule?",
+      "options": ["A fixed 9-to-5 job with clear routines","A flexible schedule with creative freedom","A dynamic job with leadership responsibilities","A job that revolves around helping people","A hands-on job with varying tasks every day"],
+      "category": "analytical"
+    },
+    {
+      "id": "i8",
+      "text": "How do you feel about public speaking?",
+      "options": ["I prefer working behind the scenes","I enjoy presenting ideas creatively","I love speaking and leading discussions","I like speaking if it helps others","I’d rather work with tools or technology than speak publicly"],
+      "category": "analytical"
+    },
+    {
+      "id": "i9",
+      "text": "What type of impact do you want to make in your career?",
+      "options": ["Advancing science, technology, or knowledge","Inspiring and entertaining people","Growing a business or making profits","Improving people’s well-being and lives","Creating and fixing practical solutions"],
+      "category": "analytical"
+    },
+    {
+      "id": "i10",
+      "text": "Which of these best describes your personality?",
+      "options": ["Logical, analytical, detail-oriented","Creative, expressive, open-minded","Confident, ambitious, leadership-driven","Empathetic, caring, people-oriented","Practical, hands-on, problem-solving"],
+      "category": "analytical"
+    }
+
+  ],
+  "aptitude": [
+    {
+      "id": "a1",
+      "text": "If 3x + 5 = 20, what is the value of x?",
+      "options": ["3", "5", "7", "15", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a2",
+      "text": "What comes next in the series? *2, 6, 12, 20, 30, ?",
+      "options": ["38", "40", "42", "44", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a3",
+      "text": " A shopkeeper buys an article for ₹800 and sells it for ₹960. What is the profit percentage? ",
+      "options": ["15%", "20%", "25%", "30%", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a4",
+      "text": " A and B can complete a task in 12 days and 15 days, respectively. In how many days can they complete it together? ",
+      "options": ["6.67 days", "7 days", "8 days", "9 days", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a5",
+      "text": "A bag contains 4 red, 5 blue, and 6 green balls. What is the probability of picking a blue ball? ",
+      "options": ["5/15", "1/3", "1/2", "2/5", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a6",
+      "text": " If the price of a product increases by 20%, by what percentage should consumption decrease to maintain the same expenditure?",
+      "options": ["16.67%", "18%", "20%", "22%", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a7",
+      "text": "A train moves at 72 km/h. How much time does it take to cover 600 meters?",
+      "options": ["20 sec", "25 sec", "30 sec", "35 sec", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a8",
+      "text": "If the ratio of ages of A and B is 3:5 and their total age is 40, what is A’s age? ",
+      "options": ["15", "18", "20", "24", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a9",
+      "text": "If MANGO is coded as 41578, how is APPLE coded ? ",
+      "options": ["13376", "13378", "15376", "15378", "None of these"],
+      "category": "numerical"
+    },
+    {
+      "id": "a10",
+      "text": "At what time between 3:00 and 4:00 will the hands of the clock be together? ",
+      "options": ["3.15", "3.20", "3.21/11", "3.25", "None of these"],
+      "category": "numerical"
+    }
+  ],
+  "career": [
+    {
+      "id": "c1",
+      "text": "Which work environment do you prefer?",
+      "options": ["Office setting", "Outdoor environment", "Laboratory", "Creative studio", "Remote work"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c2",
+      "text": " What type of work excites you the most?",
+      "options": ["Solving puzzles, coding, or analyzing data", "Creating designs, music, or writing stories", " Leading a business or making strategic decisions", " Helping people improve their lives", "Building, fixing, or working with machines"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c3",
+      "text": "Which setting do you prefer for your work?",
+      "options": [" A quiet office with a computer and research material", " A creative space with art supplies or a music studio", "A fast-paced corporate office with networking opportunities", " A hospital, school, or community center", "A workshop, factory, or outdoor site"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c4",
+      "text": " What kind of challenges do you enjoy solving?",
+      "options": ["Logical problems, numbers, and data analysis", "Finding new ways to express creativity", "Managing people and making business decisions", " Helping others solve their personal or social issues", " Fixing machines, working with tools, or designing structures"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c5",
+      "text": "What best describes your ideal workday?",
+      "options": [" Working with numbers, data, or technical projects", "Creating something unique and expressive", "Networking, negotiating, and making decisions", "Interacting with people and providing support", "Doing hands-on work, fixing, or constructing"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c6",
+      "text": "How do you prefer to work?",
+      "options": ["Independently, focusing on research or analysis", " Collaboratively, brainstorming and sharing creative ideas", "Leading a team and driving results", " Helping and advising others one-on-one", "Outdoors, in a workshop, or with hands-on tasks"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c7",
+      "text": "Which of these do you enjoy most?",
+      "options": ["Writing code, solving math problems, or analyzing statistics", "Making art, playing music, or designing graphics", " Planning events, managing teams, or leading meetings", " Helping others through teaching or counseling", " Fixing cars, working with machines, or crafting something"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c8",
+      "text": "What is your biggest motivation for choosing a career?",
+      "options": ["Intellectual challenges and problem-solving", "Expressing creativity and innovation", "Achieving financial success and recognition", " Making a meaningful impact on people’s lives", "Working with my hands and seeing tangible results"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c9",
+      "text": " What subjects do you enjoy learning about?",
+      "options": ["Math, physics, and computer science", "Literature, art, and storytelling", "Business, economics, and leadership", "Psychology, sociology, and education", "Engineering, mechanics, and technology"],
+      "category": "work_environment"
+    },
+    {
+      "id": "c10",
+      "text": " If you had to pick one job to do for a lifetime, what would it be?",
+      "options": ["Scientist, engineer, or data analyst", " Artist, musician, or filmmaker", " CEO, business owner, or financial consultant", "Teacher, counselor, or healthcare worker", " Mechanic, electrician, or carpenter"],
+      "category": "work_environment"
+    }
+  ],
+  "personality": [
+    {
+      "id": "p1",
+      "text": "In group situations, do you prefer to:",
+      "options": ["Lead the discussion", "Contribute occasionally", "Listen and observe", "Take notes", "Coordinate between people"],
+      "category": "leadership"
+    },
+    {
+      "id": "p2",
+      "text": "What is your preferred way of solving problems?",
+      "options": ["Researching and gathering all the facts first", " Thinking outside the box and coming up with new ideas", "Making a structured plan and delegating tasks", "Talking to others and understanding their perspectives", "Trying different practical solutions until one works"],
+      "category": "leadership"
+    },
+    {
+      "id": "p3",
+      "text": " How do you prefer to communicate?",
+      "options": [" Through written messages or structured presentations", "With humor, storytelling, and creativity", "Directly and confidently, getting to the point", " By listening carefully and expressing empathy", " Through actions rather than words"],
+      "category": "leadership"
+    },
+    {
+      "id": "p4",
+      "text": " What type of work style best describes you?",
+      "options": ["Precise and detail-focused", "Flexible and open to new ideas", "Goal-driven and structured", "Team-oriented and cooperative", " Independent and hands-on"],
+      "category": "leadership"
+    },
+    {
+      "id": "p5",
+      "text": ". How do you react to stress or pressure?",
+      "options": [" I analyze the situation and make a plan", " I use humor and creativity to cope", "I take charge and find a solution quickly", "I talk to someone for support and reassurance", " I focus on immediate actions to fix the issue"],
+      "category": "leadership"
+    },
+    {
+      "id": "p6",
+      "text": "How do you prefer to spend your free time?",
+      "options": ["Reading, researching, or learning something new", "Creating art, music, or working on personal projects", "Networking, socializing, or working on self-improvement", "Volunteering, helping friends, or spending time with loved ones", "Doing physical activities, fixing things, or outdoor work"],
+      "category": "leadership"
+    },
+    {
+      "id": "p7",
+      "text": "How do you handle change?",
+      "options": [" I take time to analyze the best approach before adapting", "I embrace change as an opportunity for creativity", " I lead others through change with confidence", " I focus on how change affects people and support them", "I adjust quickly and take action"],
+      "category": "leadership"
+    },
+    {
+      "id": "p8",
+      "text": "How do you define success?",
+      "options": ["Achieving knowledge and mastery in my field", "Expressing my creativity and making an impact", "Reaching goals, gaining recognition, and leading others", "Helping others and making a positive difference", "Completing practical tasks and seeing results"],
+      "category": "leadership"
+    },
+    {
+      "id": "p9",
+      "text": "What best describes your social preferences?",
+      "options": ["I prefer deep, meaningful conversations over small talk", "I enjoy social settings where I can be creative", "I like networking and leading discussions", "I enjoy helping and supporting people", " I prefer to work alone or in small groups"],
+      "category": "leadership"
+    },
+    {
+      "id": "p10",
+      "text": "What type of projects do you enjoy the most?",
+      "options": [" Researching and analyzing detailed information", " Creating unique designs, music, or stories", "Managing a project and leading a team", "Working with people to improve their lives", "Building, repairing, or crafting something"],
+      "category": "leadership"
+    }
+  ]
+}
